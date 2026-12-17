@@ -1,0 +1,143 @@
+<svg viewBox="0 0 840 424" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ayy — Design-minded Front-end Engineer">
+  <style>
+    .sans {
+      font-family: 'Helvetica Neue', Helvetica, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+    }
+    .serif {
+      font-family: Georgia, 'Iowan Old Style', serif;
+    }
+    .mono {
+      font-family: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    .curve-trace {
+      stroke-dasharray: 260;
+      stroke-dashoffset: 260;
+      animation: drawCurve 3.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .motion-bead {
+      animation: slideEase 3.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .status-pulse {
+      animation: softPulse 3.6s ease-in-out infinite;
+    }
+    @keyframes drawCurve {
+      0%   { stroke-dashoffset: 260; opacity: 0.25; }
+      65%  { stroke-dashoffset: 0; opacity: 1; }
+      88%  { stroke-dashoffset: 0; opacity: 1; }
+      100% { stroke-dashoffset: 0; opacity: 0.25; }
+    }
+    @keyframes slideEase {
+      0%   { transform: translateX(0px); }
+      68%  { transform: translateX(218px); }
+      88%  { transform: translateX(218px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes softPulse {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.38; }
+    }
+  </style>
+
+  <!-- ==================== ROW 1 ==================== -->
+
+  <!-- Tile A: Hero Identity -->
+  <rect x="0.5" y="0.5" width="531" height="227" rx="12" fill="#12161E" stroke="#242C38" stroke-width="1" />
+
+  <circle class="status-pulse" cx="31" cy="29" r="3" fill="#FF4D00" />
+  <text x="42" y="32.5" class="mono" font-size="10" fill="#9CA3AF" letter-spacing="1.4">DESIGN ENGINEER  /  4–5 YRS</text>
+  <text x="504" y="32.5" text-anchor="end" class="mono" font-size="10" fill="#647082" letter-spacing="1.4">SPEC.01</text>
+
+  <line x1="28" y1="48" x2="504" y2="48" stroke="#1F2632" stroke-width="0.75" />
+
+  <text x="26" y="114" class="sans" font-size="62" font-weight="600" letter-spacing="-2.6" fill="#F3F4F6">Ayy<tspan class="serif" dx="1" font-size="56" fill="#FF4D00">.</tspan></text>
+
+  <text x="28" y="148" class="sans" font-size="14.5" fill="#B0B8C4">Front-end engineer working between interface design, motion, and code.</text>
+  <text x="28" y="170" class="sans" font-size="14.5" fill="#7D8796">Obsessed with tactile interactions, visual precision, and quiet craft.</text>
+
+  <text x="28" y="205" class="mono" font-size="9.5" fill="#768395" letter-spacing="1.2">UI/UX  ·  INTERACTION  ·  MOTION  ·  CREATIVE CODING</text>
+
+  <!-- Tile B: Live Motion Curve Specimen -->
+  <rect x="544.5" y="0.5" width="295" height="227" rx="12" fill="#12161E" stroke="#242C38" stroke-width="1" />
+
+  <text x="568" y="32.5" class="mono" font-size="10" fill="#9CA3AF" letter-spacing="1.4">MOTION CURVE</text>
+  <text x="816" y="32.5" text-anchor="end" class="mono" font-size="10" fill="#647082" letter-spacing="1.2">EXPO OUT</text>
+
+  <!-- Recessed Graph Well -->
+  <rect x="568" y="46" width="248" height="122" rx="8" fill="#0B0E14" stroke="#1F2632" stroke-width="0.75" />
+
+  <!-- Subtle 4x3 Technical Grid -->
+  <g stroke="#181E29" stroke-width="0.75">
+    <line x1="630" y1="46" x2="630" y2="168" />
+    <line x1="692" y1="46" x2="692" y2="168" />
+    <line x1="754" y1="46" x2="754" y2="168" />
+    <line x1="568" y1="86.5" x2="816" y2="86.5" />
+    <line x1="568" y1="127.5" x2="816" y2="127.5" />
+  </g>
+
+  <!-- Linear Reference Diagonal -->
+  <line x1="592" y1="148" x2="792" y2="66" stroke="#263040" stroke-width="0.75" stroke-dasharray="2.5 3.5" />
+
+  <!-- Control Handles for cubic-bezier(0.22, 1, 0.36, 1) -->
+  <line x1="592" y1="148" x2="636" y2="66" stroke="#3F4B5E" stroke-width="0.9" />
+  <line x1="792" y1="66" x2="664" y2="66" stroke="#3F4B5E" stroke-width="0.9" />
+
+  <!-- Base Curve + Animated Trace -->
+  <path d="M 592 148 C 636 66, 664 66, 792 66" fill="none" stroke="#2A3446" stroke-width="1.6" stroke-linecap="round" />
+  <path class="curve-trace" d="M 592 148 C 636 66, 664 66, 792 66" fill="none" stroke="#E5E7EB" stroke-width="1.8" stroke-linecap="round" />
+
+  <!-- Control Points & Anchors -->
+  <circle cx="636" cy="66" r="2.8" fill="#0B0E14" stroke="#FF4D00" stroke-width="1.25" />
+  <circle cx="664" cy="66" r="2.8" fill="#0B0E14" stroke="#8B949E" stroke-width="1.2" />
+  <circle cx="592" cy="148" r="2.8" fill="#F3F4F6" />
+  <circle cx="792" cy="66" r="2.8" fill="#F3F4F6" />
+
+  <!-- Synchronized Live Motion Track -->
+  <line x1="583" y1="184" x2="801" y2="184" stroke="#263040" stroke-width="1.2" stroke-linecap="round" />
+  <circle class="motion-bead" cx="583" cy="184" r="3.5" fill="#FF4D00" />
+
+  <text x="568" y="205" class="mono" font-size="9.5" fill="#768395" letter-spacing="0.4">cubic-bezier(0.22, 1, 0.36, 1)</text>
+
+  <!-- ==================== ROW 2 ==================== -->
+
+  <!-- Tile C: Craft / Discipline Matrix -->
+  <rect x="0.5" y="240.5" width="339" height="183" rx="12" fill="#12161E" stroke="#242C38" stroke-width="1" />
+
+  <text x="28" y="272" class="mono" font-size="10" fill="#9CA3AF" letter-spacing="1.4">01  /  PRACTICE</text>
+  <text x="312" y="272" text-anchor="end" class="mono" font-size="10" fill="#647082" letter-spacing="1.2">FOCUS</text>
+  <line x1="28" y1="286" x2="312" y2="286" stroke="#1F2632" stroke-width="0.75" />
+
+  <text x="28" y="314" class="mono" font-size="10" fill="#647082">01</text>
+  <text x="54" y="314" class="sans" font-size="13.5" fill="#ECEFF4">UI / UX Implementation</text>
+  <text x="312" y="314" text-anchor="end" class="mono" font-size="9.5" fill="#768395">PRECISION</text>
+
+  <text x="28" y="342" class="mono" font-size="10" fill="#647082">02</text>
+  <text x="54" y="342" class="sans" font-size="13.5" fill="#ECEFF4">Motion Design</text>
+  <text x="312" y="342" text-anchor="end" class="mono" font-size="9.5" fill="#768395">FLUIDITY</text>
+
+  <text x="28" y="370" class="mono" font-size="10" fill="#647082">03</text>
+  <text x="54" y="370" class="sans" font-size="13.5" fill="#ECEFF4">Creative Coding</text>
+  <text x="312" y="370" text-anchor="end" class="mono" font-size="9.5" fill="#768395">VISUALS</text>
+
+  <text x="28" y="398" class="mono" font-size="10" fill="#647082">04</text>
+  <text x="54" y="398" class="sans" font-size="13.5" fill="#ECEFF4">Data Visualization</text>
+  <text x="312" y="398" text-anchor="end" class="mono" font-size="9.5" fill="#768395">CLARITY</text>
+
+  <!-- Tile D: Engineering Stack -->
+  <rect x="352.5" y="240.5" width="487" height="183" rx="12" fill="#12161E" stroke="#242C38" stroke-width="1" />
+
+  <text x="380" y="272" class="mono" font-size="10" fill="#9CA3AF" letter-spacing="1.4">02  /  TOOLING</text>
+  <text x="812" y="272" text-anchor="end" class="mono" font-size="10" fill="#647082" letter-spacing="1.2">10 MODULES</text>
+  <line x1="380" y1="286" x2="812" y2="286" stroke="#1F2632" stroke-width="0.75" />
+
+  <text x="380" y="314" class="mono" font-size="10" fill="#768395" letter-spacing="1">FRAMEWORKS</text>
+  <text x="518" y="314" class="sans" font-size="13.5" fill="#ECEFF4">Vue <tspan fill="#647082"> · </tspan> React</text>
+
+  <text x="380" y="342" class="mono" font-size="10" fill="#768395" letter-spacing="1">LANGUAGES</text>
+  <text x="518" y="342" class="sans" font-size="13.5" fill="#ECEFF4">TypeScript <tspan fill="#647082"> · </tspan> Node.js</text>
+
+  <text x="380" y="370" class="mono" font-size="10" fill="#768395" letter-spacing="1">STYLING &amp; BUILD</text>
+  <text x="518" y="370" class="sans" font-size="13.5" fill="#ECEFF4">Tailwind CSS <tspan fill="#647082"> · </tspan> UnoCSS <tspan fill="#647082"> · </tspan> Vite <tspan fill="#647082"> · </tspan> Webpack</text>
+
+  <text x="380" y="398" class="mono" font-size="10" fill="#768395" letter-spacing="1">VISUALIZATION</text>
+  <text x="518" y="398" class="sans" font-size="13.5" fill="#ECEFF4">AntV <tspan fill="#647082"> · </tspan> ECharts</text>
+</svg>
